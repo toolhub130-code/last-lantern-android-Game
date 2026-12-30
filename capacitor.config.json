@@ -1,0 +1,9 @@
+{
+  "appId": "com.dp.lastlantern",
+  "appName": "Last Lantern",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}
